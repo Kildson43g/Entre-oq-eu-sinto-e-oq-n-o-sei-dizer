@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta para Pyetra</title>
+  <style>
+    /* Fonte e reset básico */
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Playfair Display', serif;
+      background: linear-gradient(to bottom, #1c1c2a, #2a2a3d);
+      color: #e0e0e0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      overflow: hidden;
+      position: relative;
+      padding: 20px;
+    }
+
+    /* Fundo com partículas sutis */
+    .particle {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 50%;
+      animation: float 12s linear infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(100vh) translateX(0); opacity: 0; }
+      50% { opacity: 0.5; }
+      100% { transform: translateY(-10vh) translateX(50px); opacity: 0; }
+    }
+
+    /* Container da carta */
+    .card {
+      background: rgba(0,0,0,0.5);
+      padding: 40px 30px;
+      border-radius: 20px;
+      max-width: 700px;
+      text-align: center;
+      backdrop-filter: blur(5px);
+      box-shadow: 0 0 20px rgba(0,0,0,0.7);
+      animation: fadeIn 2s ease-in-out forwards;
+      opacity: 0;
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #f0d9ff;
+    }
+
+    p {
+      margin-bottom: 20px;
+      line-height: 1.6;
+      font-size: 1.1rem;
+      opacity: 0;
+      animation: textFade 1s forwards;
+    }
+
+    /* Aparecimento sequencial do texto */
+    p:nth-child(1) { animation-delay: 0.5s; }
+    p:nth-child(2) { animation-delay: 2s; }
+    p:nth-child(3) { animation-delay: 3.5s; }
+    p:nth-child(4) { animation-delay: 5s; }
+    p:nth-child(5) { animation-delay: 6.5s; }
+    p:nth-child(6) { animation-delay: 8s; }
+    p:nth-child(7) { animation-delay: 9.5s; }
+    p:nth-child(8) { animation-delay: 11s; }
+
+    @keyframes textFade {
+      to { opacity: 1; }
+    }
+
+    .credit {
+      margin-top: 30px;
+      font-size: 1rem;
+      color: rgba(255,255,255,0.6);
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Partículas sutis -->
+  <div class="particle" style="left: 10%; animation-duration: 14s;"></div>
+  <div class="particle" style="left: 30%; animation-duration: 18s;"></div>
+  <div class="particle" style="left: 50%; animation-duration: 12s;"></div>
+  <div class="particle" style="left: 70%; animation-duration: 16s;"></div>
+  <div class="particle" style="left: 90%; animation-duration: 13s;"></div>
+
+  <div class="card">
+    <h1>Para Pyetra</h1>
+    <p>Tem algo em ti que eu não sei explicar — e talvez nem queira.</p>
+    <p>É como se tua presença deixasse o mundo mais leve, como se cada palavra tua tivesse o poder de acalmar até os dias mais pesados.</p>
+    <p>Às vezes eu fico pensando… como teria sido se eu não tivesse mandado mensagem naquele dia?</p>
+    <p>Talvez tudo continuasse igual — os dias passando um atrás do outro, todos parecendo os mesmos, sem cor, sem motivo, só o silêncio e o vazio de quem vive esperando o próximo amanhecer.</p>
+    <p>Mas eu mandei. E foi aí que tudo começou a mudar. Tua risada virou som de calma, tua voz virou abrigo, e teu jeito — tão teu — virou meu ponto de paz no meio do caos.</p>
+    <p>Não sei se foi destino, sorte ou só um acaso bonito, mas tu fez meus dias ganharem sentido. E por mais que eu tente explicar o que sinto, nenhuma palavra parece suficiente.</p>
+    <p>É como se tu tivesse entrado na minha vida com uma delicadeza que nem o tempo entende. Sem prometer nada, foi ficando — e o espaço que tu ocupou hoje não dá pra medir.</p>
+    <p>Talvez o que eu mais goste em tudo isso é a forma como tu me faz sentir que o simples é bonito, que estar perto é o suficiente, e que, às vezes, o coração entende antes da razão.</p>
+    <p>Tu és a calma depois da tempestade, e a razão pela qual eu não quero mais voltar a ser quem eu era antes de te conhecer.</p>
+    <div class="credit">— Zidane</div>
+  </div>
+
+</body>
+</html>
